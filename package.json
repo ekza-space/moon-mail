@@ -1,0 +1,16 @@
+{
+  "name": "@ekza/moon-mail",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test",
+    "pack:game": "npm run build && ekza-game pack --html build/index.html --id moon-mail --title \"Лунная почта · Moon Mail\" --out published"
+  },
+  "devDependencies": {
+    "@ekza/space-game-sdk": "https://raw.githubusercontent.com/ekza-space/space-game-sdk/42aff67075d7d95a503da29e5579547c59408237/published/sdk/ekza-space-game-sdk-0.3.0.tgz",
+    "vite": "6.4.3"
+  },
+  "license": "MIT"
+}
