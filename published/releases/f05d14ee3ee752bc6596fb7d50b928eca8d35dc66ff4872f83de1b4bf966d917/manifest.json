@@ -1,0 +1,9 @@
+{
+  "protocol": 1,
+  "id": "moon-mail",
+  "title": "Лунная почта · Moon Mail",
+  "frame": {
+    "url": "./frame.html",
+    "sha256": "ddf278b3c30f9d7df3fba7fe6fb2af39ef71d9e6e7128d97b50b7fc251f1e2c9"
+  }
+}
